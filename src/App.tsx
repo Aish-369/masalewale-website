@@ -25,7 +25,7 @@ export default function App(){
  return <>
   <div className="topline"><span>महाराष्ट्राच्या चवीचा सुगंध</span><i>✳</i><span>A TASTE OF HOME, IN EVERY PINCH</span></div>
   <header className="header"><a className="brand" href="#top"><b className="mark">म</b><span><strong>MASALEWALE</strong><small>मसाल्यांची अस्सल दुनिया</small></span></a>
-   <nav className={mobile?'nav open':'nav'}><button onClick={()=>go('top')}>Home</button><button onClick={()=>go('products')}>Our Masale</button><button onClick={()=>go('story')}>Our Story</button><button onClick={()=>go('footer')}>Contact</button></nav>
+   <nav className={mobile?'nav open':'nav'}><button onClick={()=>go('top')}>Home</button><button onClick={()=>go('products')}>Our Masale</button><button onClick={()=>go('finder')}>Dish Finder</button><button onClick={()=>go('story')}>Our Story</button><button onClick={()=>go('footer')}>Contact</button></nav>
    <div className="actions"><button className="bag" onClick={()=>setOpen(true)}><ShoppingBag size={17}/> <span>Bag</span><i>{count}</i></button><button className="menu" aria-label="Toggle menu" onClick={()=>setMobile(!mobile)}>{mobile?<X/>:<Menu/>}</button></div>
   </header>
   <main id="top">
