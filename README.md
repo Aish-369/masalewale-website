@@ -10,7 +10,7 @@ A premium, Marathi-first storefront experience for discovering the MASALEWALE sp
 - Dish Finder with curated masala pairing ideas. These are discovery suggestions, not validated recipes or dietary advice.
 - Enquiry bag with quantity controls and browser-local persistence.
 - WhatsApp enquiry text preparation. A merchant phone number has not yet been configured, so the link does not route directly to a verified business account.
-- Marathi and English brand content, keyboard-accessible enquiry dialog, and reduced-motion support.
+- Marathi and English brand content, keyboard-accessible enquiry dialog with focus trapping and focus restoration, and reduced-motion support.\n- Installable web app manifest, branded SVG icon, and conservative offline app-shell caching for repeat visits.\n- Basic security response headers, crawler directives, and a sitemap.
 
 ## Tech stack
 
@@ -59,7 +59,7 @@ Not implemented / not verified:
 - Admin dashboard, order fulfilment workflow or shipment tracking.
 - Merchant WhatsApp routing to a confirmed business number.
 - Verified prices, pack sizes, ingredient declarations, product claims, certifications or customer reviews.
-- Automated browser tests, accessibility audit or a confirmed production deployment of the latest source.
+- Automated browser interaction tests, a formal accessibility audit or a confirmed production deployment of the latest source.\n- Full offline catalogue imagery: third-party photography and web fonts still require an internet connection.
 
 Do not treat the enquiry bag as an order: it is stored in the visitor's browser and only prepares an enquiry message. No payment is collected and no order is created.
 
