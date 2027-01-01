@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "MASALEWALE — मसाल्यांची अस्सल दुनिया",
+  "short_name": "MASALEWALE",
+  "description": "Discover Indian everyday spices and signature blends.",
+  "lang": "mr-IN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f1e7",
+  "theme_color": "#32131b",
+  "icons": [
+    {
+      "src": "/masalewale-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
