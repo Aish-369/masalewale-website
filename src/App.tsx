@@ -12,7 +12,8 @@ const products:Product[] = [
 ];
 
 export default function App(){
- const [category,setCategory]=useState('All'),[query,setQuery]=useState(''),[cart,setCart]=useState<Record<number,number>>(()=>{try{const saved=localStorage.getItem('masalewale-enquiry-bag');return saved?JSON.parse(saved) as Record<number,number>:{};}catch{return {};}}),[open,setOpen]=useState(false),[mobile,setMobile]=useState(false);\n useEffect(()=>{try{localStorage.setItem('masalewale-enquiry-bag',JSON.stringify(cart));}catch{/* Storage may be unavailable; the in-memory bag still works. */}},[cart]);
+ const [category,setCategory]=useState('All'),[query,setQuery]=useState(''),[cart,setCart]=useState<Record<number,number>>(()=>{try{const saved=localStorage.getItem('masalewale-enquiry-bag');return saved?JSON.parse(saved) as Record<number,number>:{};}catch{return {};}}),[open,setOpen]=useState(false),[mobile,setMobile]=useState(false);
+ useEffect(()=>{try{localStorage.setItem('masalewale-enquiry-bag',JSON.stringify(cart));}catch{/* Storage may be unavailable; the in-memory bag still works. */}},[cart]);
  const visible=useMemo(()=>products.filter(p=>(category==='All'||p.category===category)&&[p.name,p.mr].join(' ').toLowerCase().includes(query.toLowerCase())),[category,query]);
  const count=Object.values(cart).reduce((a,b)=>a+b,0);
  const change=(id:number,d:number)=>setCart(old=>{const n={...old,[id]:Math.max(0,(old[id]||0)+d)};if(!n[id])delete n[id];return n});
